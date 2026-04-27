@@ -1,0 +1,164 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    display:flex;
+    background:#f5f7fa;
+}
+
+/* Sidebar */
+nav{
+    width:220px;
+    height:100vh;
+    background:#1f2c38;
+    position:fixed;
+    left:0;
+    top:0;
+    padding-top:30px;
+    border-right:3px solid #1abc9c;
+}
+
+nav h2{
+    color:white;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    margin:8px 15px;
+    background:#2c3e50;
+    border-radius:8px;
+    text-align:center;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#1abc9c;
+}
+
+/* Main */
+.main{
+    margin-left:220px;
+    width:calc(100% - 220px);
+}
+
+/* Home */
+header{
+    height:100vh;
+    background:linear-gradient(to right,#2c3e50,#4ca1af);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Hero Box */
+.hero-box{
+    width:550px;
+    padding:35px;
+    text-align:center;
+    color:white;
+    background:rgba(255,255,255,0.12);
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.25);
+    backdrop-filter:blur(8px);
+    animation:floatBox 3s ease-in-out infinite;
+}
+
+.hero-box h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero-box h2{
+    font-size:28px;
+    margin-bottom:10px;
+    font-weight:normal;
+}
+
+.hero-box p{
+    font-size:18px;
+    letter-spacing:1px;
+}
+
+@keyframes floatBox{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0px);}
+}
+
+/* Sections */
+section{
+    padding:60px 30px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c3e50;
+}
+
+.card{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#2c3e50;
+    color:white;
+}
+
+/* Skills List */
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+/* Contact */
+#contact a{
+    color:#0A66C2;
+    font-size:18px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+#contact a:hover{
+    text-decoration:underline;
+}
+
+/* Footer */
+footer{
+    background:#1f2c38;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
